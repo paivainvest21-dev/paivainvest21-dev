@@ -4,12 +4,10 @@
 Construindo interfaces responsivas, sistemas práticos e soluções focadas em performance.
 
 📍 Brasil | 📧 paivainvest21@gmail.com
-[![GitHub](https://img.shields.io/badge/GitHub-paivainvest21--dev-181717?style=flat&logo=github)](https://github.com/paivainvest21-dev)
-[![Email](https://img.shields.io/badge/Email-contato-D14836?style=flat&logo=gmail&logoColor=white)](mailto:paivainvest21@gmail.com)
-<!-- Adicione seu LinkedIn aqui:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-conectar-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/SEU-USUARIO)
--->
 
+[![GitHub](https://img.shields.io/badge/GitHub-paivainvest21--dev-181717?style=flat&logo=github)](https://github.com/paivainvest21-dev)
+[![Gmail](https://img.shields.io/badge/Gmail-paivainvest21@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:paivainvest21@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-chamar-25D366?style=flat&logo=whatsapp&logoColor=white)](https://wa.me/5571991954226?text=Ol%C3%A1%20Paiva!%20Vi%20seu%20GitHub%20e%20quero%20conversar.)
 ---
 
 ### 🚀 Sobre mim
