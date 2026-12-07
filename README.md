@@ -1,16 +1,47 @@
-## Hi there 👋
+# 👋 Olá, eu sou PaivaDev
 
-<!--
-**paivainvest21-dev/paivainvest21-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Desenvolvedor Web | HTML, CSS, JavaScript & Git**
+Construindo interfaces responsivas, sistemas práticos e soluções focadas em performance.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+📍 Brasil | 📧 paivainvest21@gmail.com
+[![GitHub](https://img.shields.io/badge/GitHub-paivainvest21--dev-181717?style=flat&logo=github)](https://github.com/paivainvest21-dev)
+[![Email](https://img.shields.io/badge/Email-contato-D14836?style=flat&logo=gmail&logoColor=white)](mailto:paivainvest21@gmail.com)
+<!-- Adicione seu LinkedIn aqui:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-conectar-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/SEU-USUARIO)
 -->
+
+---
+
+### 🚀 Sobre mim
+
+- 💻 Desenvolvedor Web com foco em **HTML5, CSS3, JavaScript**
+- 🛡️ Estudando **Cibersegurança (DIO)** — Blue Team, phishing, criptografia
+- 📄 Projetos práticos: leitor de notas fiscais, landing pages, simuladores de segurança
+- 🎯 Busco primeira oportunidade / freelas como Dev Front-end
+
+### 🛠️ Stack
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+### 📌 Projetos em destaque
+
+| Projeto | Descrição | Stack |
+|---|---|---|
+| [radar-phishing-dio](https://github.com/paivainvest21-dev/radar-phishing-dio) | Radar de phishing 100% client-side com analisador heurístico + checklist Blue Team | HTML, CSS, JS |
+| [cibersecurity-desafio-ransomware-master](https://github.com/paivainvest21-dev/cibersecurity-desafio-ransomware-master) | Simulação educacional de ransomware em Python com AES-CTR | Python |
+| [Leitor-de-nota-Fiscal](https://github.com/paivainvest21-dev/Leitor-de-nota-Fiscal) | Extração e leitura automatizada de dados de notas fiscais | HTML, CSS, JS |
+| [calculadora-IMC](https://github.com/paivainvest21-dev/calculadora-IMC) | Calculadora de IMC com classificação automática | HTML, CSS, JS |
+| [SERVIPRE](https://github.com/paivainvest21-dev/SERVIPRE) | Landing page responsiva com orçamento via WhatsApp | HTML, CSS, JS |
+
+### 📊 GitHub Stats
+
+![Stats](https://github-readme-stats.vercel.app/api?username=paivainvest21-dev&show_icons=true&theme=dark&locale=pt-br)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=paivainvest21-dev&layout=compact&theme=dark&locale=pt-br)
+
+---
+
+⭐ Se algum projeto te ajudou, deixe uma estrela!
