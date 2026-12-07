@@ -13,7 +13,7 @@ Construindo interfaces responsivas, sistemas práticos e soluções focadas em p
 ### 🚀 Sobre mim
 
 - 💻 Desenvolvedor Web com foco em **HTML5, CSS3, JavaScript**
-- 🛡️ Estudando **Cibersegurança (DIO)** — Blue Team, phishing, criptografia
+- 🛡️ Cyber Security **cryptography (DIO)** — Blue Team, phishing, criptografia
 - 📄 Projetos práticos: leitor de notas fiscais, landing pages, simuladores de segurança
 - 🎯 Busco primeira oportunidade / freelas como Dev Front-end
 
